@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: linear-gradient(135deg, #0a0a0a, #1a1a2e);
+    color: #00f0ff;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    font-size: 50px;
+    color: #00f0ff;
+    text-shadow: 0 0 20px #00f0ff;
+}
+
+nav {
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    margin: 10px;
+    color: #ff007f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card {
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid #00f0ff;
+    border-radius: 15px;
+    box-shadow: 0 0 15px #00f0ff;
+}
